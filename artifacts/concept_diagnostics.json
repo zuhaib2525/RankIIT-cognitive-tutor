@@ -1,0 +1,62 @@
+[
+  {
+    "skill": "Functions",
+    "n": 2002,
+    "observed_accuracy": 0.47602397203445435,
+    "mean_predicted_correctness": 0.49453020095825195
+  },
+  {
+    "skill": "Limits & Continuity",
+    "n": 1935,
+    "observed_accuracy": 0.5049095749855042,
+    "mean_predicted_correctness": 0.459024041891098
+  },
+  {
+    "skill": "Differentiation",
+    "n": 1940,
+    "observed_accuracy": 0.42938143014907837,
+    "mean_predicted_correctness": 0.4210847020149231
+  },
+  {
+    "skill": "Integration",
+    "n": 1925,
+    "observed_accuracy": 0.39584416151046753,
+    "mean_predicted_correctness": 0.3801371455192566
+  },
+  {
+    "skill": "Quadratic Equations",
+    "n": 1887,
+    "observed_accuracy": 0.3979862332344055,
+    "mean_predicted_correctness": 0.4048502445220947
+  },
+  {
+    "skill": "Complex Numbers",
+    "n": 1863,
+    "observed_accuracy": 0.38754695653915405,
+    "mean_predicted_correctness": 0.37209010124206543
+  },
+  {
+    "skill": "Electrostatics",
+    "n": 1923,
+    "observed_accuracy": 0.31513261795043945,
+    "mean_predicted_correctness": 0.3030259907245636
+  },
+  {
+    "skill": "Kinematics",
+    "n": 1962,
+    "observed_accuracy": 0.2961263954639435,
+    "mean_predicted_correctness": 0.28247562050819397
+  },
+  {
+    "skill": "Current Electricity",
+    "n": 1928,
+    "observed_accuracy": 0.2707468867301941,
+    "mean_predicted_correctness": 0.27723169326782227
+  },
+  {
+    "skill": "Rotational Dynamics",
+    "n": 1985,
+    "observed_accuracy": 0.2528967261314392,
+    "mean_predicted_correctness": 0.26842260360717773
+  }
+]

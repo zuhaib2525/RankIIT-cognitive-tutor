@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the repository and the research grounding documented in README.md."
+title: "RankIIT Cognitive Engine"
+version: 0.2.0
+date-released: 2026-12-01
+license: MIT
+type: software

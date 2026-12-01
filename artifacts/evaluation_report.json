@@ -1,0 +1,90 @@
+{
+  "metadata": {
+    "project": "RankIIT Cognitive Engine",
+    "model": "QueryAwareKnowledgeTracer",
+    "data": "synthetic educational interaction simulation",
+    "seed": 42,
+    "students": 3000,
+    "sequence_length": 44,
+    "skills": [
+      "Functions",
+      "Limits & Continuity",
+      "Differentiation",
+      "Integration",
+      "Quadratic Equations",
+      "Complex Numbers",
+      "Electrostatics",
+      "Kinematics",
+      "Current Electricity",
+      "Rotational Dynamics"
+    ],
+    "limitations": [
+      "Synthetic data only; no real student or official JEE records were used.",
+      "Predicted correctness is not a validated mastery score.",
+      "No causal learning-gain or classroom effectiveness study has been conducted.",
+      "The architecture is an experimental implementation inspired by knowledge-tracing research, not a new foundation model."
+    ]
+  },
+  "model_metrics": {
+    "roc_auc": 0.6431684778344671,
+    "accuracy_at_0_5": 0.6451679586563307,
+    "brier_score": 0.2200504505918276,
+    "log_loss": 0.6304756585020308,
+    "ece_10_bins": 0.008296336395333887,
+    "n_predictions": 19350
+  },
+  "historical_baseline_metrics": {
+    "roc_auc": 0.6007086943880802,
+    "accuracy_at_0_5": 0.6332299741602068,
+    "brier_score": 0.2273520894536773,
+    "log_loss": 0.6464198034444607,
+    "ece_10_bins": 0.025767279880384717,
+    "n_predictions": 19350
+  },
+  "training_history": {
+    "train_loss": [
+      0.6541900178965401,
+      0.6384411278892966,
+      0.6355401277542114,
+      0.6340255561996909,
+      0.6324326781665578,
+      0.6307375956984127,
+      0.6278432046665865,
+      0.6266824673203861,
+      0.6275227736024296,
+      0.6262827305232778,
+      0.6257277551819297,
+      0.6243448362630957,
+      0.6248682211427128,
+      0.6248397932333105,
+      0.623689402552212,
+      0.6228702348821303,
+      0.6219827743137584,
+      0.6218425035476685
+    ],
+    "validation_loss": [
+      0.6497417390346527,
+      0.642819344997406,
+      0.641565591096878,
+      0.6398615092039108,
+      0.638696700334549,
+      0.6375206410884857,
+      0.6347590535879135,
+      0.6359628736972809,
+      0.6337892711162567,
+      0.6337879747152328,
+      0.6338162422180176,
+      0.6337373554706573,
+      0.6335810720920563,
+      0.6342054754495621,
+      0.634135976433754,
+      0.634035587310791,
+      0.6337081044912338,
+      0.6342519968748093
+    ]
+  },
+  "comparison": {
+    "roc_auc_delta_vs_baseline": 0.0424597834463869,
+    "brier_delta_vs_baseline": -0.007301638861849702
+  }
+}

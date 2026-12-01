@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="510" viewBox="0 0 1200 510" role="img" aria-labelledby="title desc">
+<title id="title">RankIIT Cognitive Engine architecture</title>
+<desc id="desc">Historical interactions are embedded and encoded by a GRU. A next question query attends causally to the history. A prediction head estimates next item correctness and supports practice sequencing.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#172554"/></linearGradient>
+  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d4ed8"/><stop offset="1" stop-color="#2563eb"/></linearGradient>
+  <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6d28d9"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+  <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#0d9488"/></linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#020617" flood-opacity=".35"/></filter>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#93c5fd"/></marker>
+  <style>
+    .title{font:700 27px Inter,Arial,sans-serif;fill:#f8fafc}.sub{font:400 14px Inter,Arial,sans-serif;fill:#cbd5e1}
+    .node-title{font:700 17px Inter,Arial,sans-serif;fill:#fff}.node-sub{font:400 12px Inter,Arial,sans-serif;fill:#e2e8f0}
+    .eyebrow{font:700 11px Inter,Arial,sans-serif;letter-spacing:1.5px;fill:#93c5fd}
+    .arrow{stroke:#93c5fd;stroke-width:2.2;fill:none;marker-end:url(#arrow)}
+  </style>
+</defs>
+<rect width="1200" height="510" rx="24" fill="url(#bg)"/>
+<text x="54" y="55" class="eyebrow">RANKIIT · RESEARCH PROTOTYPE</text>
+<text x="54" y="92" class="title">Query-aware cognitive state estimation</text>
+<text x="54" y="119" class="sub">Predict the next response from a learner's history and the candidate question.</text>
+
+<g filter="url(#shadow)">
+  <rect x="50" y="185" width="190" height="116" rx="16" fill="url(#blue)"/>
+  <text x="72" y="220" class="node-title">Past interactions</text>
+  <text x="72" y="247" class="node-sub">Concept · response</text>
+  <text x="72" y="267" class="node-sub">Difficulty · sequence</text>
+
+  <rect x="285" y="185" width="175" height="116" rx="16" fill="#334155"/>
+  <text x="309" y="220" class="node-title">Event encoder</text>
+  <text x="309" y="247" class="node-sub">Embeddings + projection</text>
+  <text x="309" y="267" class="node-sub">Feature fusion</text>
+
+  <rect x="505" y="185" width="175" height="116" rx="16" fill="url(#purple)"/>
+  <text x="529" y="220" class="node-title">2-layer GRU</text>
+  <text x="529" y="247" class="node-sub">Causal learner states</text>
+  <text x="529" y="267" class="node-sub">Temporal dynamics</text>
+
+  <rect x="725" y="185" width="190" height="116" rx="16" fill="url(#teal)"/>
+  <text x="748" y="220" class="node-title">Causal attention</text>
+  <text x="748" y="247" class="node-sub">Next-item query</text>
+  <text x="748" y="267" class="node-sub">History-only context</text>
+
+  <rect x="960" y="185" width="190" height="116" rx="16" fill="url(#blue)"/>
+  <text x="982" y="220" class="node-title">Prediction head</text>
+  <text x="982" y="247" class="node-sub">P(next answer correct)</text>
+  <text x="982" y="267" class="node-sub">Concept-conditioned</text>
+</g>
+<path d="M240 243 H280" class="arrow"/><path d="M460 243 H500" class="arrow"/><path d="M680 243 H720" class="arrow"/><path d="M915 243 H955" class="arrow"/>
+
+<g filter="url(#shadow)">
+  <rect x="725" y="355" width="190" height="78" rx="14" fill="#1e3a8a" stroke="#60a5fa" stroke-width="1.2"/>
+  <text x="750" y="386" class="node-title">Next question</text>
+  <text x="750" y="408" class="node-sub">Concept + difficulty query</text>
+  <rect x="960" y="355" width="190" height="78" rx="14" fill="#134e4a" stroke="#2dd4bf" stroke-width="1.2"/>
+  <text x="986" y="386" class="node-title">Practice ordering</text>
+  <text x="986" y="408" class="node-sub">Low predicted success first</text>
+</g>
+<path d="M820 355 V308" class="arrow"/><path d="M1055 301 V350" class="arrow"/>
+<text x="52" y="472" class="sub">Leakage control: prediction at time t only attends to history states at positions ≤ t.</text>
+</svg>
