@@ -108,7 +108,7 @@ def save_checkpoint(path, model, metadata):
 
 
 def load_checkpoint(path, map_location="cpu"):
-    payload = torch.load(path, map_location=map_location, weights_only=False)
+    payload = torch.load(path, map_location=map_location, weights_only=True)
     model = QueryAwareKnowledgeTracer(payload["n_skills"], **payload["model_config"])
     model.load_state_dict(payload["state_dict"]); model.eval()
     return model, payload.get("metadata", {})
