@@ -96,6 +96,8 @@ The app loads `artifacts/rankiit_cognitive_engine.pt`. The sidebar lets you add 
 pytest -q
 ```
 
+One of the tests rebuilds the held-out learners, scores the checked-in model and the baseline on them, and compares every metric with `artifacts/evaluation_report.json`. GitHub runs the suite on each push and pull request.
+
 ### 5. Explore the notebook
 
 Open [`notebooks/RankIIT_Cognitive_Engine.ipynb`](notebooks/RankIIT_Cognitive_Engine.ipynb). It walks through data generation, model construction, training, baseline comparison, calibration, and inference.
@@ -115,7 +117,7 @@ rankiit-cognitive-engine/
 ├── scripts/benchmark_seeds.py      # three-seed robustness check
 ├── scripts/make_plots.py           # regenerate result figures
 ├── notebooks/RankIIT_Cognitive_Engine.ipynb
-├── tests/test_pipeline.py          # reproducibility, leakage, shape, save/load tests
+├── tests/test_pipeline.py          # reproducibility, leakage, shape, save/load, published results
 ├── CITATION.cff
 ├── pyproject.toml
 ├── artifacts/
